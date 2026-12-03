@@ -1,0 +1,5 @@
+.env
+fewshot_runs/
+logs/
+classify_output/
+__pycache__/
